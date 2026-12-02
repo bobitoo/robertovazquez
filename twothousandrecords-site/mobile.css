@@ -546,15 +546,17 @@ a:visited {
         color: #ffffff;
         font-size: 2vh;
         cursor: pointer;
-        padding: 30%;
+        padding: 0.8625em; 
         margin: 0;
         position:relative;
         z-index: 100;
+        touch-action: manipulation; 
       }
-      
-      
+
+
       .navigation {
         display: inline-flex;
+        width: 5.75vh; 
         position: relative;
         z-index: 100;
         left:230%;
@@ -1860,12 +1862,13 @@ p {
     color: #ffffff;
     font-size: 2vh;
     cursor: pointer;
-    padding: 30%;
+    padding: 0.8625em; 
     margin: 0;
     position:relative;
     z-index: 100;
     transform: none;
     transition: none;
+    touch-action: manipulation;
   }
   button#play.action-btn {
     background-color: transparent;

@@ -357,7 +357,7 @@ h1 {
 	width:5%;
 	margin-top:-50%;
 	display:flex;
-	position: absolute; /* was relative: the -50% margin pulled all page text up off-screen */
+	position: absolute; 
 	z-index: 100;
 	height:auto;
 	animation: cars 5s 2s linear infinite;
@@ -377,7 +377,7 @@ h1 {
 	width:5%;
 	margin-top:-50%;
 	display:flex;
-	position: absolute; /* was relative: the -50% margin pulled all page text up off-screen */
+	position: absolute; 
 	z-index: 100;
 	height:auto;
 	animation: cars2 5s 4s linear infinite;
@@ -1154,7 +1154,7 @@ a {
 	margin-bottom:5%;
 }
 
-/* in-text links (YouTube, archive): same look as the About page "message!" link */
+
 .textlink {
 	color:white;
 	text-decoration: underline;
