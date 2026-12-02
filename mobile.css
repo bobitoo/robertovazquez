@@ -163,7 +163,6 @@ h1 {
 	width:70%;
 	left:5%;
 	position: relative;
-	display: auto;
 	margin-bottom: 5%;
 }
 .abouttext22 {
@@ -180,16 +179,26 @@ h1 {
 	padding-bottom:20%;
 }
 .abouttext3 {
-	width: 60%;
+	width: 40%;
 	left: 5%;
 	position: relative;
 	top: 70%;
 	color: white;
-	font-size: 15vw;  
+	font-size: 8vw;  
 	z-index: 10;
 	overflow: visible;
 }
 
+.abouttext333 {
+	width: 40%;
+	left: 5%;
+	position: relative;
+	top: 70%;
+	color: white;
+	font-size: 3vw;  
+	z-index: 10;
+	overflow: visible;
+}
 .aboutdivmain {
 	position: absolute;
 	display: block;
@@ -210,7 +219,7 @@ h1 {
 	width: 60%;
 	left: 5%;
 	position: relative;
-	padding-top: 10%;
+	padding-top: 20%;
 	margin-bottom: 15%;
 	color: white;
 	font-size: 5vw;  
@@ -243,6 +252,18 @@ h1 {
 	z-index: 10;
 	overflow: visible;
 	padding-top:20%
+}
+
+.linkbottomabout{
+	width: 60%;
+	left: 5%;
+	position: relative;
+	display: block;
+	margin-bottom: 40%;
+	color: white;
+	font-size: 3vw;
+	z-index: 10;
+	overflow: visible;
 }
 
 .linkbottom1{
@@ -317,7 +338,7 @@ h1 {
 	max-width:90%;
 	display:block;
 	position: relative;
-	width:90%;
+	width:100%;
 	height:80%;
 	margin-top:30%;
 }
@@ -325,7 +346,7 @@ h1 {
 	width:5%;
 	margin-top:-50%;
 	display:flex;
-	position: relative;
+	position: absolute; /* was relative: the -50% margin pulled all page text up off-screen */
 	z-index: 100;
 	height:auto;
 	animation: cars 5s 2s linear infinite;
@@ -345,7 +366,7 @@ h1 {
 	width:5%;
 	margin-top:-50%;
 	display:flex;
-	position: relative;
+	position: absolute; /* was relative: the -50% margin pulled all page text up off-screen */
 	z-index: 100;
 	height:auto;
 	animation: cars2 5s 4s linear infinite;
@@ -411,9 +432,6 @@ h1 {
 	color:black
 }
 
-.pagetitles {
-    width: 100%;
-}
 
 
 body, html {
@@ -494,7 +512,6 @@ a {
 .menulink {
 	color:white;
 	text-decoration: none;
-	text-decoration: bold;
 	
 }
 
@@ -507,9 +524,7 @@ a {
 
 .ttwmain {
 	margin-top:100%;
-	min-height: 100vh; 
 	height: auto;      
-	padding-bottom: 30%; 
 }
 
 .worksabout {
@@ -784,9 +799,6 @@ a {
 	mix-blend-mode: difference;
 }
 
-.ppimage3 {
-	display:none;
-}
 .projectphotos {
 	width:50%;
 	display: block;
@@ -1051,6 +1063,28 @@ a {
 		opacity:1;
 	}
 }
+.messagebutton {
+	color:white;
+	text-decoration: underline;
+}
+.messagebutton:hover {
+	animation: messagebutton 10s linear infinite;
+	transition-duration: 0.5s;
+}
+@keyframes messagebutton {
+	0% { color:white; }
+	10% { color:rgb(255, 0, 0); }
+	20% { color:rgb(255, 153, 0); }
+	30% { color:rgb(251, 255, 0); }
+	40% { color:rgb(72, 255, 0); }
+	50% { color:rgb(0, 255, 221); }
+	60% { color:rgb(0, 38, 255); }
+	70% { color:rgb(132, 0, 255); }
+	80% { color:rgb(255, 0, 234); }
+	90% { color:rgb(255, 0, 98); }
+	100% { color:rgb(255, 255, 255); }
+}
+
 .stargif {
 	width:30%;
 	display: inline-flex;
@@ -1063,7 +1097,7 @@ a {
 }
 
 .ttw1 {
-	width:70%;
+	width:100%;
 	height:400%;
 	display:block;
 	position: relative;
@@ -1084,4 +1118,38 @@ a {
 	display: inline-flex;
 	position: relative;
 	margin-bottom:5%;
+}
+
+.bnw1 {
+	width:100%;
+	height:10%;
+	display:block;
+	position:relative;
+	top:20%;
+	left:5%;
+}
+
+.bnw2 {
+	width:35%;
+	height:auto;
+	display: inline-flex;
+	position: relative;
+	margin-bottom:5%;
+}
+.bnw3 {
+	width:70%;
+	height:auto;
+	display: inline-flex;
+	position: relative;
+	margin-bottom:5%;
+}
+
+/* in-text links (YouTube, archive): same look as the About page "message!" link */
+.textlink {
+	color:white;
+	text-decoration: underline;
+}
+.textlink:hover {
+	animation: messagebutton 10s linear infinite;
+	transition-duration: 0.5s;
 }
